@@ -107,7 +107,7 @@ export default function BurgerMenu({ isOpen, onClose }: BurgerMenuProps) {
       {/* Menu Panel */}
       <div
         ref={menuRef}
-        className="fixed top-0 right-0 w-full md:w-1/2 h-screen z-[101] translate-x-full"
+        className="fixed top-0 right-0 w-4/5 md:w-1/2 h-screen z-[101] translate-x-full"
       >
         {/* Glass Background */}
         <div className="absolute inset-0 glass-panel neon-border" />
@@ -136,7 +136,7 @@ export default function BurgerMenu({ isOpen, onClose }: BurgerMenuProps) {
                   if (el) itemsRef.current[index] = el;
                 }}
                 onClick={onClose}
-                className="group relative font-display text-3xl md:text-4xl font-bold text-foreground hover:text-primary transition-colors duration-300"
+                className="group relative font-display text-xl md:text-2xl font-bold text-foreground hover:text-primary transition-colors duration-300"
               >
                 <span className="relative z-10">{item.label}</span>
                 <span className="absolute left-0 bottom-0 w-0 h-0.5 bg-primary transition-all duration-500 group-hover:w-full" />

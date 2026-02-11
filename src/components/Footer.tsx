@@ -14,25 +14,17 @@ export default function Footer() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
             {/* Brand */}
             <div className="lg:col-span-1">
-              <Link to="/" className="inline-flex items-center gap-2 mb-6">
-                <div className="w-10 h-10">
-                  <svg viewBox="0 0 100 100" className="w-full h-full">
-                    <path
-                      d="M50 10 L90 90 L10 90 Z"
-                      fill="none"
-                      stroke="hsl(156, 100%, 50%)"
-                      strokeWidth="3"
-                    />
-                    <path
-                      d="M50 30 L70 70 L30 70 Z"
-                      fill="hsl(156, 100%, 50%)"
-                      fillOpacity="0.3"
-                    />
-                  </svg>
-                </div>
-                <div className="font-display font-bold text-lg tracking-wider">
-                  <span className="text-foreground">PEAK</span>
-                  <span className="text-primary">FLOW</span>
+              <Link to="/" className="inline-block mb-6">
+                <div className="relative w-40 sm:w-44 md:w-48 flex items-center justify-start -ml-3 sm:-ml-4" style={{ height: '5rem' }}>
+                  <img 
+                    src="/newlogo.png" 
+                    alt="Peakflow Innovations Logo"
+                    className="
+                      w-full h-auto
+                      object-contain
+                      drop-shadow-[0_0_40px_rgba(0,255,180,0.7)]
+                    "
+                  />
                 </div>
               </Link>
               <p className="text-muted-foreground mb-6">

@@ -70,11 +70,11 @@ const services = [
   },
 ];
 
-export default function Services() {
+export default function Services() { 
   return (
     <main className="pt-24">
       {/* Hero Section */}
-      <section className="section-padding relative overflow-hidden">
+      <section className="pt-16 pb-10 md:py-24 px-6 md:px-12 lg:px-24 relative overflow-hidden">
         <div className="absolute inset-0 grid-pattern opacity-10" />
         
         <div className="container mx-auto text-center relative">

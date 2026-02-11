@@ -176,9 +176,9 @@ export default function About() {
             </AnimatedHeading>
           </SectionReveal>
 
-          <div className="relative">
+          <div className="relative pl-10 md:pl-0">
             {/* Timeline Line */}
-            <div className="absolute left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-primary via-primary/50 to-transparent hidden md:block" />
+            <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-primary via-primary/50 to-transparent" />
 
             <div className="space-y-12">
               {timeline.map((item, index) => (
@@ -197,7 +197,7 @@ export default function About() {
                   </div>
                   
                   {/* Center Dot */}
-                  <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 w-4 h-4">
+                  <div className="absolute left-4 md:left-1/2 top-1/2 -translate-y-1/2 -translate-x-1/2 w-4 h-4">
                     <div className="w-full h-full rounded-full bg-primary neon-glow" />
                   </div>
                   

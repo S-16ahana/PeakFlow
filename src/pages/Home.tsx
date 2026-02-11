@@ -77,17 +77,7 @@ export default function Home() {
   return (
     <main className="overflow-x-hidden">
       {/* Hero Section */}
-      <section ref={heroRef} className="relative min-h-screen flex items-center justify-center overflow-hidden">
-        {/* Background Image */}
-        <div className="absolute inset-0">
-          <img
-            src={heroBg}
-            alt=""
-            className="w-full h-full object-cover opacity-40"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/40 to-background" />
-        </div>
-
+      <section ref={heroRef} className="relative min-h-screen flex items-center justify-center overflow-hidden bg-background">
         {/* 3D Sphere */}
         <HeroSphere />
 
@@ -111,19 +101,20 @@ export default function Home() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in" style={{ animationDelay: '0.8s' }}>
             <Link to="/services" className="btn-magnetic btn-primary-neon">
-              Build My Brand
+              Explore Our Services
             </Link>
             <Link to="/contact" className="btn-magnetic">
-              Talk To Founder
+             START A CONVERSATION
+
             </Link>
           </div>
 
           {/* Scroll Indicator */}
-          <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-float">
+          {/* <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-float">
             <div className="w-6 h-10 rounded-full border-2 border-primary/50 flex justify-center">
               <div className="w-1 h-3 bg-primary rounded-full mt-2 animate-pulse" />
             </div>
-          </div>
+          </div> */}
         </div>
       </section>
 
@@ -161,6 +152,18 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-r from-primary/5 via-primary/10 to-primary/5" />
         
         <div className="container mx-auto px-6">
+          <SectionReveal className="text-center mb-12">
+            <span className="text-primary text-sm tracking-widest uppercase mb-4 block">
+              Proof in Numbers
+            </span>
+            <AnimatedHeading as="h2" className="font-display text-3xl md:text-4xl font-bold">
+              Results That Speak
+            </AnimatedHeading>
+            <p className="text-muted-foreground text-lg max-w-2xl mx-auto mt-4">
+              From premium campaigns to seamless execution — here’s what we’ve delivered so far.
+            </p>
+          </SectionReveal>
+
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             {[
               { value: '150+', label: 'Projects Delivered' },

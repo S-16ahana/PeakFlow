@@ -27,10 +27,16 @@ const App = () => {
   useEffect(() => {
     // Initialize Lenis for smooth scrolling
     const lenis = new Lenis({
-      duration: 1.2,
+      duration: 1.8,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       orientation: 'vertical',
       smoothWheel: true,
+      smoothTouch: false,
+      wheelMultiplier: 0.8,
+      touchMultiplier: 2,
+      normalizeWheel: true,
+      autoResize: true,
+      syncTouch: false,
     });
 
     function raf(time: number) {
@@ -40,8 +46,17 @@ const App = () => {
 
     requestAnimationFrame(raf);
 
+    // Stop Lenis during route transitions
+    const stopLenis = () => lenis.stop();
+    const startLenis = () => lenis.start();
+
+    window.addEventListener('beforeunload', stopLenis);
+    window.addEventListener('load', startLenis);
+
     return () => {
       lenis.destroy();
+      window.removeEventListener('beforeunload', stopLenis);
+      window.removeEventListener('load', startLenis);
     };
   }, []);
 
